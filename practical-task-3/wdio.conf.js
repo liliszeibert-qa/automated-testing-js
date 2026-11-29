@@ -243,8 +243,8 @@ exports.config = {
             if (!fs.existsSync(screenshotDir)) {
                 fs.mkdirSync(screenshotDir, { recursive: true })
             }
-    
-            const filename = `${Date.now()}-${test.title.replace(/[^a-z0-9]/gi, '_')}.png`
+            const browserName = browser.capabilities.browserName;
+            const filename = `${Date.now()}-${browserName}-${test.title.replace(/[^a-z0-9]/gi, '_')}.png`
             const screenshotPath = path.join(screenshotDir, filename)
     
             await browser.saveScreenshot(screenshotPath)

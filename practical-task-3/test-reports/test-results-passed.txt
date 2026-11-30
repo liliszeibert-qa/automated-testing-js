@@ -1,0 +1,637 @@
+
+> practical-task-3@1.0.0 test
+> wdio run wdio.conf.js
+
+
+Execution of 2 workers started at 2026-11-29T13:16:48.611Z
+
+2026-11-29T13:16:48.627Z INFO @wdio/cli:launcher: Run onPrepare hook
+2026-11-29T13:16:48.628Z INFO @wdio/utils: Setting up browser driver for: chrome@stable - firefox@stable
+2026-11-29T13:16:48.629Z INFO @wdio/utils: Setting up browser binaries for: chrome@stable - firefox@stable
+2026-11-29T13:16:49.230Z INFO webdriver: Using Chromedriver v128.0.6613.138 from cache directory /var/folders/2k/v6js6vt90cxgxr_2nx0f0cn00000gn/T
+2026-11-29T13:16:49.232Z INFO @wdio/cli:launcher: Run onWorkerStart hook
+2026-11-29T13:16:49.232Z INFO @wdio/cli:launcher: Run onWorkerStart hook
+2026-11-29T13:16:49.233Z INFO @wdio/local-runner: Start worker 0-0 with arg: run,wdio.conf.js
+2026-11-29T13:16:49.238Z INFO @wdio/local-runner: Start worker 1-0 with arg: run,wdio.conf.js
+[0-0] 2026-11-29T13:16:49.940Z INFO @wdio/local-runner: Run worker command: run
+[1-0] 2026-11-29T13:16:49.944Z INFO @wdio/local-runner: Run worker command: run
+[1-0] RUNNING in firefox - file:///test/specs/epam.e2e.js
+[0-0] RUNNING in chrome - file:///test/specs/epam.e2e.js
+[1-0] 2026-11-29T13:16:50.098Z INFO webdriver: Initiate new session using the WebDriver protocol
+[0-0] 2026-11-29T13:16:50.098Z INFO webdriver: Initiate new session using the WebDriver protocol
+[0-0] 2026-11-29T13:16:50.355Z INFO webdriver: Using Chromedriver v128.0.6613.138 from cache directory /var/folders/2k/v6js6vt90cxgxr_2nx0f0cn00000gn/T
+[0-0] 2026-11-29T13:16:50.374Z INFO chromedriver: Starting ChromeDriver 128.0.6613.138 (d6209c7e65ea9d64ce403e9de18f8915e2f8708a-refs/branch-heads/6613@{#1712}) on port 55868
+[0-0] 2026-11-29T13:16:50.375Z INFO chromedriver: Remote connections are allowed by an allowlist (0.0.0.0).
+[0-0] 2026-11-29T13:16:50.375Z INFO chromedriver: Please see https://chromedriver.chromium.org/security-considerations for suggestions on keeping ChromeDriver safe.
+[0-0] 2026-11-29T13:16:50.378Z INFO chromedriver: ChromeDriver was started successfully on port 55868.
+[1-0] 2026-11-29T13:16:50.550Z INFO geckodriver: Starting Geckodriver at /var/folders/2k/v6js6vt90cxgxr_2nx0f0cn00000gn/T/geckodriver with params: --port=55869 --allow-hosts=0.0.0.0 --host=0.0.0.0 --websocket-port=0
+[1-0] 2026-11-29T13:16:50.558Z INFO geckodriver: 1795958210557	geckodriver	INFO	Listening on 0.0.0.0:55869
+[0-0] 2026-11-29T13:16:51.370Z INFO @wdio/utils: Started Chromedriver v128.0.6613.138 with params --port=55868 --allowed-origins=* --allowed-ips=0.0.0.0 in 1082ms on port 55868
+[0-0] 2026-11-29T13:16:51.485Z INFO webdriver: [POST] http://127.0.0.1:55868/session
+[0-0] 2026-11-29T13:16:51.485Z INFO webdriver: DATA {
+[0-0]   capabilities: {
+[0-0]     alwaysMatch: { browserName: 'chrome', 'goog:chromeOptions': [Object] },
+[0-0]     firstMatch: [ {} ]
+[0-0]   },
+[0-0]   desiredCapabilities: {
+[0-0]     browserName: 'chrome',
+[0-0]     'goog:chromeOptions': {
+[0-0]       binary: '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',
+[0-0]       prefs: [Object]
+[0-0]     }
+[0-0]   }
+[0-0] }
+[1-0] 2026-11-29T13:16:51.562Z INFO @wdio/utils: Started GeckoDriver in 1274ms on port 55869
+[1-0] 2026-11-29T13:16:51.657Z INFO webdriver: [POST] http://127.0.0.1:55869/session
+[1-0] 2026-11-29T13:16:51.657Z INFO webdriver: DATA {
+[1-0]   capabilities: {
+[1-0]     alwaysMatch: { browserName: 'firefox', 'moz:firefoxOptions': [Object] },
+[1-0]     firstMatch: [ {} ]
+[1-0]   },
+[1-0]   desiredCapabilities: {
+[1-0]     browserName: 'firefox',
+[1-0]     'moz:firefoxOptions': { binary: '/Applications/Firefox.app/Contents/MacOS/Firefox' }
+[1-0]   }
+[1-0] }
+[1-0] 2026-11-29T13:16:51.673Z INFO geckodriver: 1795958211672	mozrunner::runner	INFO	Running command: MOZ_CRASHREPORTER="1" MOZ_CRASHREPORTER_NO_REPORT="1" MOZ_CRASHREPORTER_SHUTDOWN="1" "/Applications/Firefox. ... "--marionette" "-foreground" "-no-remote" "-profile" "/var/folders/2k/v6js6vt90cxgxr_2nx0f0cn00000gn/T/rust_mozprofilenyFmH0"
+[1-0] 2026-11-29T13:16:51.753Z WARN geckodriver: setrlimit: Invalid argument
+[1-0] 2026-11-29T13:16:52.398Z INFO geckodriver: 1795958212397	Marionette	INFO	Marionette enabled
+[1-0] 2026-11-29T13:16:52.521Z WARN geckodriver: 2026-11-29 13:16:52.521 Firefox GPU Helper[11360:4274365] *** CFMessagePort: bootstrap_register(): failed 1100 (0x44c) 'Permission denied', port = 0x9d0f, name = 'com.apple.tsm.portname'
+[1-0] 2026-11-29T13:16:52.522Z WARN geckodriver: See /usr/include/servers/bootstrap_defs.h for the error codes.
+[0-0] 2026-11-29T13:16:52.592Z INFO webdriver: COMMAND navigateTo("https://www.epam.com/")
+[0-0] 2026-11-29T13:16:52.592Z INFO webdriver: [POST] http://127.0.0.1:55868/session/4b9d1ac72819273dc995c8a9f178e083/url
+[0-0] 2026-11-29T13:16:52.593Z INFO webdriver: DATA { url: 'https://www.epam.com/' }
+[1-0] 2026-11-29T13:16:52.763Z WARN geckodriver: 2026-11-29 13:16:52.763 Firefox GPU Helper[11360:4274365] *** CFMessagePort: bootstrap_register(): failed 1100 (0x44c) 'Permission denied', port = 0xa94f, name = 'com.apple.coredrag'
+[1-0] 2026-11-29T13:16:52.763Z WARN geckodriver: See /usr/include/servers/bootstrap_defs.h for the error codes.
+[1-0] 2026-11-29T13:16:52.774Z WARN geckodriver: 2026-11-29 13:16:52.774 Firefox GPU Helper[11360:4274365] unable to obtain configuration from file:///Library/Preferences/com.apple.ViewBridge.plist due to Error Domain=NSCocoaErrorDomain Code=257 "The file “com.apple.ViewBridge.plist” couldn’t be opened because you don’t have permission to view it." UserInfo={NSFilePath=/Library/Preferences/com.apple.ViewBridge.plist, NSUnderlyingError=0x11f9adc80 {Error Domain=NSPOSIXErrorDomain Code=1 "Operation not permitted"}}
+[1-0] 2026-11-29T13:16:53.123Z INFO geckodriver: 1795958213123	Marionette	INFO	Listening on port 55885
+[1-0] 2026-11-29T13:16:53.219Z INFO geckodriver: Read port: 55885
+[1-0] 2026-11-29T13:16:54.930Z INFO webdriver: COMMAND navigateTo("https://www.epam.com/")
+[1-0] 2026-11-29T13:16:54.931Z INFO webdriver: [POST] http://127.0.0.1:55869/session/d6ddeb29-023d-4821-ac64-971dc43e16d0/url
+[1-0] 2026-11-29T13:16:54.931Z INFO webdriver: DATA { url: 'https://www.epam.com/' }
+[0-0] 2026-11-29T13:16:55.059Z INFO webdriver: RESULT null
+[0-0] 2026-11-29T13:16:55.063Z INFO webdriver: COMMAND getUrl()
+[0-0] 2026-11-29T13:16:55.064Z INFO webdriver: COMMAND findElement("css selector", "img.header__logo:nth-child(3)")
+[0-0] 2026-11-29T13:16:55.064Z INFO webdriver: [GET] http://127.0.0.1:55868/session/4b9d1ac72819273dc995c8a9f178e083/url
+[0-0] 2026-11-29T13:16:55.065Z INFO webdriver: [POST] http://127.0.0.1:55868/session/4b9d1ac72819273dc995c8a9f178e083/element
+[0-0] 2026-11-29T13:16:55.065Z INFO webdriver: DATA { using: 'css selector', value: 'img.header__logo:nth-child(3)' }
+[0-0] 2026-11-29T13:16:55.074Z INFO webdriver: RESULT https://www.epam.com/
+[0-0] 2026-11-29T13:16:55.190Z INFO webdriver: RESULT {
+[0-0]   'element-6066-11e4-a52e-4f735466cecf': 'f.342B112D4394A6F254FE883A2B1FA2B6.d.74B28E17DA6CFE7433A07CFF7183FD3A.e.5'
+[0-0] }
+[0-0] 2026-11-29T13:16:55.196Z INFO webdriver: COMMAND executeScript(<fn>, <object>)
+[0-0] 2026-11-29T13:16:55.197Z INFO webdriver: [POST] http://127.0.0.1:55868/session/4b9d1ac72819273dc995c8a9f178e083/execute/sync
+[0-0] 2026-11-29T13:16:55.197Z INFO webdriver: DATA {
+[0-0]   script: 'isElementDisplayed(...) [8489 bytes]',
+[0-0]   args: [
+[0-0]     {
+[0-0]       'element-6066-11e4-a52e-4f735466cecf': 'f.342B112D4394A6F254FE883A2B1FA2B6.d.74B28E17DA6CFE7433A07CFF7183FD3A.e.5',
+[0-0]       ELEMENT: 'f.342B112D4394A6F254FE883A2B1FA2B6.d.74B28E17DA6CFE7433A07CFF7183FD3A.e.5'
+[0-0]     }
+[0-0]   ]
+[0-0] }
+[0-0] 2026-11-29T13:16:55.274Z INFO webdriver: RESULT true
+[0-0] 2026-11-29T13:16:55.277Z INFO webdriver: COMMAND navigateTo("https://www.epam.com/")
+[0-0] 2026-11-29T13:16:55.277Z INFO webdriver: [POST] http://127.0.0.1:55868/session/4b9d1ac72819273dc995c8a9f178e083/url
+[0-0] 2026-11-29T13:16:55.277Z INFO webdriver: DATA { url: 'https://www.epam.com/' }
+[1-0] 2026-11-29T13:16:55.856Z INFO geckodriver: console.error: "Experiment desktop-release-rollout-show-relay-to-all-browsers-next-sign-up-modal-cta has unknown featureId: email-autocomplete-relay"
+[1-0] 2026-11-29T13:16:55.880Z INFO geckodriver: console.error: "Experiment visual-card-updates has unknown featureId: newtabRefinedCardsLayout"
+[0-0] 2026-11-29T13:16:55.903Z INFO webdriver: RESULT null
+[0-0] 2026-11-29T13:16:55.904Z INFO webdriver: COMMAND findElement("css selector", "li.top-navigation__item:nth-child(5) a")
+[0-0] 2026-11-29T13:16:55.905Z INFO webdriver: [POST] http://127.0.0.1:55868/session/4b9d1ac72819273dc995c8a9f178e083/element
+[0-0] 2026-11-29T13:16:55.905Z INFO webdriver: DATA {
+[0-0]   using: 'css selector',
+[0-0]   value: 'li.top-navigation__item:nth-child(5) a'
+[0-0] }
+[1-0] 2026-11-29T13:16:55.912Z INFO geckodriver: console.error: "Experiment enable-nimbus-unenrollment-synchronization has unknown featureId: nimbusStore"
+[0-0] 2026-11-29T13:16:56.025Z INFO webdriver: RESULT {
+[0-0]   'element-6066-11e4-a52e-4f735466cecf': 'f.342B112D4394A6F254FE883A2B1FA2B6.d.ADE546B8E0BC25A6420F8F9A559F332F.e.58'
+[0-0] }
+[0-0] 2026-11-29T13:16:56.028Z INFO webdriver: COMMAND executeScript(<fn>, <object>)
+[0-0] 2026-11-29T13:16:56.029Z INFO webdriver: [POST] http://127.0.0.1:55868/session/4b9d1ac72819273dc995c8a9f178e083/execute/sync
+[0-0] 2026-11-29T13:16:56.029Z INFO webdriver: DATA {
+[0-0]   script: 'isElementDisplayed(...) [8489 bytes]',
+[0-0]   args: [
+[0-0]     {
+[0-0]       'element-6066-11e4-a52e-4f735466cecf': 'f.342B112D4394A6F254FE883A2B1FA2B6.d.ADE546B8E0BC25A6420F8F9A559F332F.e.58',
+[0-0]       ELEMENT: 'f.342B112D4394A6F254FE883A2B1FA2B6.d.ADE546B8E0BC25A6420F8F9A559F332F.e.58'
+[0-0]     }
+[0-0]   ]
+[0-0] }
+[1-0] 2026-11-29T13:16:56.034Z INFO geckodriver: console.error: "Experiment private-window-visual-refresh-design-change-only has unknown featureId: feltPrivacy"
+[0-0] 2026-11-29T13:16:56.040Z INFO webdriver: RESULT true
+[0-0] 2026-11-29T13:16:56.042Z INFO webdriver: COMMAND executeScript(<fn>, <object>)
+[0-0] 2026-11-29T13:16:56.042Z INFO webdriver: [POST] http://127.0.0.1:55868/session/4b9d1ac72819273dc995c8a9f178e083/execute/sync
+[0-0] 2026-11-29T13:16:56.042Z INFO webdriver: DATA {
+[0-0]   script: 'isElementDisplayed(...) [8489 bytes]',
+[0-0]   args: [
+[0-0]     {
+[0-0]       'element-6066-11e4-a52e-4f735466cecf': 'f.342B112D4394A6F254FE883A2B1FA2B6.d.ADE546B8E0BC25A6420F8F9A559F332F.e.58',
+[0-0]       ELEMENT: 'f.342B112D4394A6F254FE883A2B1FA2B6.d.ADE546B8E0BC25A6420F8F9A559F332F.e.58'
+[0-0]     }
+[0-0]   ]
+[0-0] }
+[0-0] 2026-11-29T13:16:56.054Z INFO webdriver: RESULT true
+[0-0] 2026-11-29T13:16:56.054Z INFO webdriver: COMMAND executeScript(<fn>, <object>)
+[0-0] 2026-11-29T13:16:56.054Z INFO webdriver: [POST] http://127.0.0.1:55868/session/4b9d1ac72819273dc995c8a9f178e083/execute/sync
+[0-0] 2026-11-29T13:16:56.054Z INFO webdriver: DATA {
+[0-0]   script: 'isElementClickable(...) [5982 bytes]',
+[0-0]   args: [
+[0-0]     {
+[0-0]       'element-6066-11e4-a52e-4f735466cecf': 'f.342B112D4394A6F254FE883A2B1FA2B6.d.ADE546B8E0BC25A6420F8F9A559F332F.e.58',
+[0-0]       ELEMENT: 'f.342B112D4394A6F254FE883A2B1FA2B6.d.ADE546B8E0BC25A6420F8F9A559F332F.e.58'
+[0-0]     }
+[0-0]   ]
+[0-0] }
+[0-0] 2026-11-29T13:16:56.066Z INFO webdriver: RESULT true
+[0-0] 2026-11-29T13:16:56.067Z INFO webdriver: COMMAND elementClick("f.342B112D4394A6F254FE883A2B1FA2B6.d.ADE546B8E0BC25A6420F8F9A559F332F.e.58")
+[0-0] 2026-11-29T13:16:56.068Z INFO webdriver: [POST] http://127.0.0.1:55868/session/4b9d1ac72819273dc995c8a9f178e083/element/f.342B112D4394A6F254FE883A2B1FA2B6.d.ADE546B8E0BC25A6420F8F9A559F332F.e.58/click
+[1-0] 2026-11-29T13:16:56.514Z INFO webdriver: RESULT null
+[1-0] 2026-11-29T13:16:56.517Z INFO webdriver: COMMAND getUrl()
+[1-0] 2026-11-29T13:16:56.518Z INFO webdriver: COMMAND findElement("css selector", "img.header__logo:nth-child(3)")
+[1-0] 2026-11-29T13:16:56.518Z INFO webdriver: [GET] http://127.0.0.1:55869/session/d6ddeb29-023d-4821-ac64-971dc43e16d0/url
+[1-0] 2026-11-29T13:16:56.520Z INFO webdriver: [POST] http://127.0.0.1:55869/session/d6ddeb29-023d-4821-ac64-971dc43e16d0/element
+[1-0] 2026-11-29T13:16:56.520Z INFO webdriver: DATA { using: 'css selector', value: 'img.header__logo:nth-child(3)' }
+[1-0] 2026-11-29T13:16:56.534Z INFO webdriver: RESULT https://www.epam.com/
+[1-0] 2026-11-29T13:16:56.581Z INFO webdriver: RESULT {
+[1-0]   'element-6066-11e4-a52e-4f735466cecf': '878c6cf6-572a-429a-8df8-5c6ca60d4541'
+[1-0] }
+[1-0] 2026-11-29T13:16:56.591Z INFO webdriver: COMMAND executeScript(<fn>, <object>)
+[1-0] 2026-11-29T13:16:56.592Z INFO webdriver: [POST] http://127.0.0.1:55869/session/d6ddeb29-023d-4821-ac64-971dc43e16d0/execute/sync
+[1-0] 2026-11-29T13:16:56.592Z INFO webdriver: DATA {
+[1-0]   script: 'isElementDisplayed(...) [8489 bytes]',
+[1-0]   args: [
+[1-0]     {
+[1-0]       'element-6066-11e4-a52e-4f735466cecf': '878c6cf6-572a-429a-8df8-5c6ca60d4541',
+[1-0]       ELEMENT: '878c6cf6-572a-429a-8df8-5c6ca60d4541'
+[1-0]     }
+[1-0]   ]
+[1-0] }
+[1-0] 2026-11-29T13:16:56.642Z INFO webdriver: RESULT true
+[1-0] 2026-11-29T13:16:56.644Z INFO webdriver: COMMAND navigateTo("https://www.epam.com/")
+[1-0] 2026-11-29T13:16:56.644Z INFO webdriver: [POST] http://127.0.0.1:55869/session/d6ddeb29-023d-4821-ac64-971dc43e16d0/url
+[1-0] 2026-11-29T13:16:56.644Z INFO webdriver: DATA { url: 'https://www.epam.com/' }
+[1-0] 2026-11-29T13:16:57.480Z INFO webdriver: RESULT null
+[1-0] 2026-11-29T13:16:57.481Z INFO webdriver: COMMAND findElement("css selector", "li.top-navigation__item:nth-child(5) a")
+[1-0] 2026-11-29T13:16:57.481Z INFO webdriver: [POST] http://127.0.0.1:55869/session/d6ddeb29-023d-4821-ac64-971dc43e16d0/element
+[1-0] 2026-11-29T13:16:57.481Z INFO webdriver: DATA {
+[1-0]   using: 'css selector',
+[1-0]   value: 'li.top-navigation__item:nth-child(5) a'
+[1-0] }
+[1-0] 2026-11-29T13:16:57.493Z INFO webdriver: RESULT {
+[1-0]   'element-6066-11e4-a52e-4f735466cecf': 'e5152091-e721-4107-80c1-d500ff91c993'
+[1-0] }
+[1-0] 2026-11-29T13:16:57.496Z INFO webdriver: COMMAND executeScript(<fn>, <object>)
+[1-0] 2026-11-29T13:16:57.496Z INFO webdriver: [POST] http://127.0.0.1:55869/session/d6ddeb29-023d-4821-ac64-971dc43e16d0/execute/sync
+[1-0] 2026-11-29T13:16:57.496Z INFO webdriver: DATA {
+[1-0]   script: 'isElementDisplayed(...) [8489 bytes]',
+[1-0]   args: [
+[1-0]     {
+[1-0]       'element-6066-11e4-a52e-4f735466cecf': 'e5152091-e721-4107-80c1-d500ff91c993',
+[1-0]       ELEMENT: 'e5152091-e721-4107-80c1-d500ff91c993'
+[1-0]     }
+[1-0]   ]
+[1-0] }
+[1-0] 2026-11-29T13:16:57.509Z INFO webdriver: RESULT true
+[1-0] 2026-11-29T13:16:57.510Z INFO webdriver: COMMAND executeScript(<fn>, <object>)
+[1-0] 2026-11-29T13:16:57.510Z INFO webdriver: [POST] http://127.0.0.1:55869/session/d6ddeb29-023d-4821-ac64-971dc43e16d0/execute/sync
+[1-0] 2026-11-29T13:16:57.510Z INFO webdriver: DATA {
+[1-0]   script: 'isElementDisplayed(...) [8489 bytes]',
+[1-0]   args: [
+[1-0]     {
+[1-0]       'element-6066-11e4-a52e-4f735466cecf': 'e5152091-e721-4107-80c1-d500ff91c993',
+[1-0]       ELEMENT: 'e5152091-e721-4107-80c1-d500ff91c993'
+[1-0]     }
+[1-0]   ]
+[1-0] }
+[1-0] 2026-11-29T13:16:57.552Z INFO webdriver: RESULT true
+[1-0] 2026-11-29T13:16:57.552Z INFO webdriver: COMMAND executeScript(<fn>, <object>)
+[1-0] 2026-11-29T13:16:57.552Z INFO webdriver: [POST] http://127.0.0.1:55869/session/d6ddeb29-023d-4821-ac64-971dc43e16d0/execute/sync
+[1-0] 2026-11-29T13:16:57.552Z INFO webdriver: DATA {
+[1-0]   script: 'isElementClickable(...) [5982 bytes]',
+[1-0]   args: [
+[1-0]     {
+[1-0]       'element-6066-11e4-a52e-4f735466cecf': 'e5152091-e721-4107-80c1-d500ff91c993',
+[1-0]       ELEMENT: 'e5152091-e721-4107-80c1-d500ff91c993'
+[1-0]     }
+[1-0]   ]
+[1-0] }
+[1-0] 2026-11-29T13:16:57.560Z INFO webdriver: RESULT true
+[1-0] 2026-11-29T13:16:57.561Z INFO webdriver: COMMAND elementClick("e5152091-e721-4107-80c1-d500ff91c993")
+[1-0] 2026-11-29T13:16:57.562Z INFO webdriver: [POST] http://127.0.0.1:55869/session/d6ddeb29-023d-4821-ac64-971dc43e16d0/element/e5152091-e721-4107-80c1-d500ff91c993/click
+[1-0] 2026-11-29T13:16:57.762Z WARN geckodriver: 2026-11-29 13:16:57.762 Firefox GPU Helper[11360:4274365] In -[NSApplication(NSQuietSafeQuit) _updateCanQuitQuietlyAndSafely], _LSSetApplicationInformationItem(NSCanQuitQuietlyAndSafely) returned error -600
+[0-0] 2026-11-29T13:16:59.036Z INFO webdriver: RESULT null
+[0-0] 2026-11-29T13:16:59.037Z INFO webdriver: COMMAND getUrl()
+[0-0] 2026-11-29T13:16:59.038Z INFO webdriver: [GET] http://127.0.0.1:55868/session/4b9d1ac72819273dc995c8a9f178e083/url
+[0-0] 2026-11-29T13:16:59.078Z INFO webdriver: RESULT https://www.epam.com/careers
+[0-0] 2026-11-29T13:16:59.081Z INFO webdriver: COMMAND navigateTo("https://www.epam.com/careers")
+[0-0] 2026-11-29T13:16:59.081Z INFO webdriver: [POST] http://127.0.0.1:55868/session/4b9d1ac72819273dc995c8a9f178e083/url
+[0-0] 2026-11-29T13:16:59.081Z INFO webdriver: DATA { url: 'https://www.epam.com/careers' }
+[0-0] 2026-11-29T13:16:59.895Z INFO webdriver: RESULT null
+[0-0] 2026-11-29T13:16:59.896Z INFO webdriver: COMMAND findElement("xpath", "//span[contains(normalize-space(), "Create")]")
+[0-0] 2026-11-29T13:16:59.897Z INFO webdriver: [POST] http://127.0.0.1:55868/session/4b9d1ac72819273dc995c8a9f178e083/element
+[0-0] 2026-11-29T13:16:59.897Z INFO webdriver: DATA {
+[0-0]   using: 'xpath',
+[0-0]   value: '//span[contains(normalize-space(), "Create")]'
+[0-0] }
+[0-0] 2026-11-29T13:17:00.049Z INFO webdriver: RESULT {
+[0-0]   'element-6066-11e4-a52e-4f735466cecf': 'f.342B112D4394A6F254FE883A2B1FA2B6.d.C8499AC4FDCAA285CF8175B81A1B2DF7.e.116'
+[0-0] }
+[0-0] 2026-11-29T13:17:00.054Z INFO webdriver: COMMAND executeScript(<fn>, <object>)
+[0-0] 2026-11-29T13:17:00.054Z INFO webdriver: [POST] http://127.0.0.1:55868/session/4b9d1ac72819273dc995c8a9f178e083/execute/sync
+[0-0] 2026-11-29T13:17:00.054Z INFO webdriver: DATA {
+[0-0]   script: 'isElementDisplayed(...) [8489 bytes]',
+[0-0]   args: [
+[0-0]     {
+[0-0]       'element-6066-11e4-a52e-4f735466cecf': 'f.342B112D4394A6F254FE883A2B1FA2B6.d.C8499AC4FDCAA285CF8175B81A1B2DF7.e.116',
+[0-0]       ELEMENT: 'f.342B112D4394A6F254FE883A2B1FA2B6.d.C8499AC4FDCAA285CF8175B81A1B2DF7.e.116'
+[0-0]     }
+[0-0]   ]
+[0-0] }
+[0-0] 2026-11-29T13:17:00.088Z INFO webdriver: RESULT true
+[0-0] 2026-11-29T13:17:00.089Z INFO webdriver: COMMAND getElementText("f.342B112D4394A6F254FE883A2B1FA2B6.d.C8499AC4FDCAA285CF8175B81A1B2DF7.e.116")
+[0-0] 2026-11-29T13:17:00.089Z INFO webdriver: [GET] http://127.0.0.1:55868/session/4b9d1ac72819273dc995c8a9f178e083/element/f.342B112D4394A6F254FE883A2B1FA2B6.d.C8499AC4FDCAA285CF8175B81A1B2DF7.e.116/text
+[0-0] 2026-11-29T13:17:00.117Z INFO webdriver: RESULT Create
+[0-0] Your Career
+[0-0] 2026-11-29T13:17:00.119Z INFO webdriver: COMMAND navigateTo("https://www.epam.com/careers")
+[0-0] 2026-11-29T13:17:00.119Z INFO webdriver: [POST] http://127.0.0.1:55868/session/4b9d1ac72819273dc995c8a9f178e083/url
+[0-0] 2026-11-29T13:17:00.119Z INFO webdriver: DATA { url: 'https://www.epam.com/careers' }
+[0-0] 2026-11-29T13:17:00.873Z INFO webdriver: RESULT null
+[0-0] 2026-11-29T13:17:00.874Z INFO webdriver: COMMAND findElement("css selector", "a.button-body[href*="careers.epam.com/en/jobs"]")
+[0-0] 2026-11-29T13:17:00.874Z INFO webdriver: [POST] http://127.0.0.1:55868/session/4b9d1ac72819273dc995c8a9f178e083/element
+[0-0] 2026-11-29T13:17:00.874Z INFO webdriver: DATA {
+[0-0]   using: 'css selector',
+[0-0]   value: 'a.button-body[href*="careers.epam.com/en/jobs"]'
+[0-0] }
+[0-0] 2026-11-29T13:17:01.027Z INFO webdriver: RESULT {
+[0-0]   'element-6066-11e4-a52e-4f735466cecf': 'f.342B112D4394A6F254FE883A2B1FA2B6.d.7CD5FECF6B093ABD1FA567D9D73901DC.e.139'
+[0-0] }
+[0-0] 2026-11-29T13:17:01.030Z INFO webdriver: COMMAND elementClick("f.342B112D4394A6F254FE883A2B1FA2B6.d.7CD5FECF6B093ABD1FA567D9D73901DC.e.139")
+[0-0] 2026-11-29T13:17:01.031Z INFO webdriver: [POST] http://127.0.0.1:55868/session/4b9d1ac72819273dc995c8a9f178e083/element/f.342B112D4394A6F254FE883A2B1FA2B6.d.7CD5FECF6B093ABD1FA567D9D73901DC.e.139/click
+[0-0] 2026-11-29T13:17:01.138Z INFO webdriver: RESULT null
+[0-0] 2026-11-29T13:17:01.141Z INFO webdriver: COMMAND getUrl()
+[0-0] 2026-11-29T13:17:01.141Z INFO webdriver: [GET] http://127.0.0.1:55868/session/4b9d1ac72819273dc995c8a9f178e083/url
+[0-0] 2026-11-29T13:17:01.810Z INFO webdriver: RESULT https://careers.epam.com/en/jobs?utm_medium=internal&utm_campaign=ta&utm_source=www.epam.com&utm_term=start-your-search-here&utm_content=job-search
+[0-0] 2026-11-29T13:17:01.811Z INFO webdriver: COMMAND getUrl()
+[0-0] 2026-11-29T13:17:01.811Z INFO webdriver: [GET] http://127.0.0.1:55868/session/4b9d1ac72819273dc995c8a9f178e083/url
+[0-0] 2026-11-29T13:17:01.892Z INFO webdriver: RESULT https://careers.epam.com/en/jobs?utm_medium=internal&utm_campaign=ta&utm_source=www.epam.com&utm_term=start-your-search-here&utm_content=job-search
+[0-0] 2026-11-29T13:17:01.895Z INFO webdriver: COMMAND navigateTo("https://www.epam.com/")
+[0-0] 2026-11-29T13:17:01.895Z INFO webdriver: [POST] http://127.0.0.1:55868/session/4b9d1ac72819273dc995c8a9f178e083/url
+[0-0] 2026-11-29T13:17:01.895Z INFO webdriver: DATA { url: 'https://www.epam.com/' }
+[1-0] 2026-11-29T13:17:01.935Z WARN geckodriver: JavaScript warning: https://player.vimeo.com/video/1098716609?h=a6692f2d97&wmode=opaque, line 110: unreachable code after return statement
+[1-0] 2026-11-29T13:17:02.665Z WARN geckodriver: JavaScript warning: https://player.vimeo.com/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a621e3e5e8cad93d, line 1: Script terminated by timeout at:
+[1-0] 2026-11-29T13:17:02.665Z WARN geckodriver: ag@https://player.vimeo.com/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a621e3e5e8cad93d:1:648
+[1-0] 2026-11-29T13:17:02.665Z WARN geckodriver: @https://player.vimeo.com/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a621e3e5e8cad93d:1:3061
+[1-0] 2026-11-29T13:17:02.665Z WARN geckodriver: 
+[0-0] 2026-11-29T13:17:02.742Z INFO webdriver: RESULT null
+[0-0] 2026-11-29T13:17:02.743Z INFO webdriver: COMMAND findElement("css selector", "#onetrust-accept-btn-handler")
+[0-0] 2026-11-29T13:17:02.743Z INFO webdriver: COMMAND findElement("css selector", "#onetrust-banner-sdk")
+[0-0] 2026-11-29T13:17:02.743Z INFO webdriver: [POST] http://127.0.0.1:55868/session/4b9d1ac72819273dc995c8a9f178e083/element
+[0-0] 2026-11-29T13:17:02.743Z INFO webdriver: DATA { using: 'css selector', value: '#onetrust-accept-btn-handler' }
+[0-0] 2026-11-29T13:17:02.744Z INFO webdriver: [POST] http://127.0.0.1:55868/session/4b9d1ac72819273dc995c8a9f178e083/element
+[0-0] 2026-11-29T13:17:02.744Z INFO webdriver: DATA { using: 'css selector', value: '#onetrust-banner-sdk' }
+[1-0] 2026-11-29T13:17:02.875Z INFO geckodriver: [GFX1-]: WebRender ignored an iframe of pipeline PipelineId(44, 0) in pipeline PipelineId(39, 0)
+[1-0] 2026-11-29T13:17:02.894Z WARN geckodriver: JavaScript warning: https://player.vimeo.com/video/1098716609?h=a6692f2d97&wmode=opaque, line 110: unreachable code after return statement
+[0-0] 2026-11-29T13:17:02.967Z INFO webdriver: RESULT {
+[0-0]   'element-6066-11e4-a52e-4f735466cecf': 'f.342B112D4394A6F254FE883A2B1FA2B6.d.A9DF92063BCFD6FDC81070DE89ABC4F2.e.209'
+[0-0] }
+[0-0] 2026-11-29T13:17:03.036Z INFO webdriver: RESULT {
+[0-0]   'element-6066-11e4-a52e-4f735466cecf': 'f.342B112D4394A6F254FE883A2B1FA2B6.d.A9DF92063BCFD6FDC81070DE89ABC4F2.e.208'
+[0-0] }
+[0-0] 2026-11-29T13:17:03.041Z INFO webdriver: COMMAND executeScript(<fn>, <object>)
+[0-0] 2026-11-29T13:17:03.041Z INFO webdriver: [POST] http://127.0.0.1:55868/session/4b9d1ac72819273dc995c8a9f178e083/execute/sync
+[0-0] 2026-11-29T13:17:03.042Z INFO webdriver: DATA {
+[0-0]   script: 'isElementDisplayed(...) [8489 bytes]',
+[0-0]   args: [
+[0-0]     {
+[0-0]       'element-6066-11e4-a52e-4f735466cecf': 'f.342B112D4394A6F254FE883A2B1FA2B6.d.A9DF92063BCFD6FDC81070DE89ABC4F2.e.208',
+[0-0]       ELEMENT: 'f.342B112D4394A6F254FE883A2B1FA2B6.d.A9DF92063BCFD6FDC81070DE89ABC4F2.e.208'
+[0-0]     }
+[0-0]   ]
+[0-0] }
+[0-0] 2026-11-29T13:17:03.076Z INFO webdriver: RESULT true
+[0-0] 2026-11-29T13:17:03.077Z INFO webdriver: COMMAND executeScript(<fn>, <object>)
+[0-0] 2026-11-29T13:17:03.077Z INFO webdriver: [POST] http://127.0.0.1:55868/session/4b9d1ac72819273dc995c8a9f178e083/execute/sync
+[0-0] 2026-11-29T13:17:03.077Z INFO webdriver: DATA {
+[0-0]   script: 'isElementDisplayed(...) [8489 bytes]',
+[0-0]   args: [
+[0-0]     {
+[0-0]       'element-6066-11e4-a52e-4f735466cecf': 'f.342B112D4394A6F254FE883A2B1FA2B6.d.A9DF92063BCFD6FDC81070DE89ABC4F2.e.209',
+[0-0]       ELEMENT: 'f.342B112D4394A6F254FE883A2B1FA2B6.d.A9DF92063BCFD6FDC81070DE89ABC4F2.e.209'
+[0-0]     }
+[0-0]   ]
+[0-0] }
+[0-0] 2026-11-29T13:17:03.088Z INFO webdriver: RESULT true
+[0-0] 2026-11-29T13:17:03.089Z INFO webdriver: COMMAND executeScript(<fn>, <object>)
+[0-0] 2026-11-29T13:17:03.089Z INFO webdriver: [POST] http://127.0.0.1:55868/session/4b9d1ac72819273dc995c8a9f178e083/execute/sync
+[0-0] 2026-11-29T13:17:03.089Z INFO webdriver: DATA {
+[0-0]   script: 'isElementDisplayed(...) [8489 bytes]',
+[0-0]   args: [
+[0-0]     {
+[0-0]       'element-6066-11e4-a52e-4f735466cecf': 'f.342B112D4394A6F254FE883A2B1FA2B6.d.A9DF92063BCFD6FDC81070DE89ABC4F2.e.209',
+[0-0]       ELEMENT: 'f.342B112D4394A6F254FE883A2B1FA2B6.d.A9DF92063BCFD6FDC81070DE89ABC4F2.e.209'
+[0-0]     }
+[0-0]   ]
+[0-0] }
+[0-0] 2026-11-29T13:17:03.144Z INFO webdriver: RESULT true
+[0-0] 2026-11-29T13:17:03.145Z INFO webdriver: COMMAND executeScript(<fn>, <object>)
+[0-0] 2026-11-29T13:17:03.145Z INFO webdriver: [POST] http://127.0.0.1:55868/session/4b9d1ac72819273dc995c8a9f178e083/execute/sync
+[0-0] 2026-11-29T13:17:03.145Z INFO webdriver: DATA {
+[0-0]   script: 'isElementClickable(...) [5982 bytes]',
+[0-0]   args: [
+[0-0]     {
+[0-0]       'element-6066-11e4-a52e-4f735466cecf': 'f.342B112D4394A6F254FE883A2B1FA2B6.d.A9DF92063BCFD6FDC81070DE89ABC4F2.e.209',
+[0-0]       ELEMENT: 'f.342B112D4394A6F254FE883A2B1FA2B6.d.A9DF92063BCFD6FDC81070DE89ABC4F2.e.209'
+[0-0]     }
+[0-0]   ]
+[0-0] }
+[0-0] 2026-11-29T13:17:03.169Z INFO webdriver: RESULT true
+[0-0] 2026-11-29T13:17:03.169Z INFO webdriver: COMMAND elementClick("f.342B112D4394A6F254FE883A2B1FA2B6.d.A9DF92063BCFD6FDC81070DE89ABC4F2.e.209")
+[0-0] 2026-11-29T13:17:03.170Z INFO webdriver: [POST] http://127.0.0.1:55868/session/4b9d1ac72819273dc995c8a9f178e083/element/f.342B112D4394A6F254FE883A2B1FA2B6.d.A9DF92063BCFD6FDC81070DE89ABC4F2.e.209/click
+[0-0] 2026-11-29T13:17:03.421Z INFO webdriver: RESULT null
+[0-0] 2026-11-29T13:17:03.422Z INFO webdriver: COMMAND executeScript(<fn>, <object>)
+[0-0] 2026-11-29T13:17:03.422Z INFO webdriver: [POST] http://127.0.0.1:55868/session/4b9d1ac72819273dc995c8a9f178e083/execute/sync
+[0-0] 2026-11-29T13:17:03.422Z INFO webdriver: DATA {
+[0-0]   script: 'isElementDisplayed(...) [8489 bytes]',
+[0-0]   args: [
+[0-0]     {
+[0-0]       'element-6066-11e4-a52e-4f735466cecf': 'f.342B112D4394A6F254FE883A2B1FA2B6.d.A9DF92063BCFD6FDC81070DE89ABC4F2.e.208',
+[0-0]       ELEMENT: 'f.342B112D4394A6F254FE883A2B1FA2B6.d.A9DF92063BCFD6FDC81070DE89ABC4F2.e.208'
+[0-0]     }
+[0-0]   ]
+[0-0] }
+[0-0] 2026-11-29T13:17:03.506Z INFO webdriver: RESULT true
+[0-0] 2026-11-29T13:17:04.006Z INFO webdriver: COMMAND executeScript(<fn>, <object>)
+[0-0] 2026-11-29T13:17:04.007Z INFO webdriver: [POST] http://127.0.0.1:55868/session/4b9d1ac72819273dc995c8a9f178e083/execute/sync
+[0-0] 2026-11-29T13:17:04.007Z INFO webdriver: DATA {
+[0-0]   script: 'isElementDisplayed(...) [8489 bytes]',
+[0-0]   args: [
+[0-0]     {
+[0-0]       'element-6066-11e4-a52e-4f735466cecf': 'f.342B112D4394A6F254FE883A2B1FA2B6.d.A9DF92063BCFD6FDC81070DE89ABC4F2.e.208',
+[0-0]       ELEMENT: 'f.342B112D4394A6F254FE883A2B1FA2B6.d.A9DF92063BCFD6FDC81070DE89ABC4F2.e.208'
+[0-0]     }
+[0-0]   ]
+[0-0] }
+[0-0] 2026-11-29T13:17:04.258Z INFO webdriver: RESULT true
+[0-0] 2026-11-29T13:17:04.761Z INFO webdriver: COMMAND executeScript(<fn>, <object>)
+[0-0] 2026-11-29T13:17:04.761Z INFO webdriver: [POST] http://127.0.0.1:55868/session/4b9d1ac72819273dc995c8a9f178e083/execute/sync
+[0-0] 2026-11-29T13:17:04.761Z INFO webdriver: DATA {
+[0-0]   script: 'isElementDisplayed(...) [8489 bytes]',
+[0-0]   args: [
+[0-0]     {
+[0-0]       'element-6066-11e4-a52e-4f735466cecf': 'f.342B112D4394A6F254FE883A2B1FA2B6.d.A9DF92063BCFD6FDC81070DE89ABC4F2.e.208',
+[0-0]       ELEMENT: 'f.342B112D4394A6F254FE883A2B1FA2B6.d.A9DF92063BCFD6FDC81070DE89ABC4F2.e.208'
+[0-0]     }
+[0-0]   ]
+[0-0] }
+[0-0] 2026-11-29T13:17:04.768Z INFO webdriver: RESULT false
+[0-0] 2026-11-29T13:17:04.770Z INFO webdriver: COMMAND deleteSession()
+[0-0] 2026-11-29T13:17:04.770Z INFO webdriver: [DELETE] http://127.0.0.1:55868/session/4b9d1ac72819273dc995c8a9f178e083
+[0-0] 2026-11-29T13:17:04.875Z INFO webdriver: RESULT null
+[0-0] 2026-11-29T13:17:04.875Z INFO webdriver: Kill driver process with PID 11343
+[0-0] PASSED in chrome - file:///test/specs/epam.e2e.js
+2026-11-29T13:17:04.994Z INFO @wdio/cli:launcher: Run onWorkerEnd hook
+[1-0] 2026-11-29T13:17:05.783Z INFO webdriver: RESULT null
+[1-0] 2026-11-29T13:17:05.784Z INFO webdriver: COMMAND getUrl()
+[1-0] 2026-11-29T13:17:05.784Z INFO webdriver: [GET] http://127.0.0.1:55869/session/d6ddeb29-023d-4821-ac64-971dc43e16d0/url
+[1-0] 2026-11-29T13:17:05.789Z INFO webdriver: RESULT https://www.epam.com/careers
+[1-0] 2026-11-29T13:17:05.791Z INFO webdriver: COMMAND navigateTo("https://www.epam.com/careers")
+[1-0] 2026-11-29T13:17:05.791Z INFO webdriver: [POST] http://127.0.0.1:55869/session/d6ddeb29-023d-4821-ac64-971dc43e16d0/url
+[1-0] 2026-11-29T13:17:05.792Z INFO webdriver: DATA { url: 'https://www.epam.com/careers' }
+[1-0] 2026-11-29T13:17:05.933Z WARN geckodriver: JavaScript warning: https://player.vimeo.com/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a621e3ebcc770aab, line 1: Script terminated by timeout at:
+[1-0] 2026-11-29T13:17:05.934Z WARN geckodriver: a0@https://player.vimeo.com/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a621e3ebcc770aab:1:648
+[1-0] 2026-11-29T13:17:05.934Z WARN geckodriver: @https://player.vimeo.com/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a621e3ebcc770aab:1:3061
+[1-0] 2026-11-29T13:17:05.934Z WARN geckodriver: 
+[1-0] 2026-11-29T13:17:11.143Z INFO webdriver: RESULT null
+[1-0] 2026-11-29T13:17:11.143Z INFO webdriver: COMMAND findElement("xpath", "//span[contains(normalize-space(), "Create")]")
+[1-0] 2026-11-29T13:17:11.144Z INFO webdriver: [POST] http://127.0.0.1:55869/session/d6ddeb29-023d-4821-ac64-971dc43e16d0/element
+[1-0] 2026-11-29T13:17:11.144Z INFO webdriver: DATA {
+[1-0]   using: 'xpath',
+[1-0]   value: '//span[contains(normalize-space(), "Create")]'
+[1-0] }
+[1-0] 2026-11-29T13:17:11.174Z INFO webdriver: RESULT {
+[1-0]   'element-6066-11e4-a52e-4f735466cecf': 'd8e768c6-560e-439c-bd7a-f1222ac10826'
+[1-0] }
+[1-0] 2026-11-29T13:17:11.177Z INFO webdriver: COMMAND executeScript(<fn>, <object>)
+[1-0] 2026-11-29T13:17:11.177Z INFO webdriver: [POST] http://127.0.0.1:55869/session/d6ddeb29-023d-4821-ac64-971dc43e16d0/execute/sync
+[1-0] 2026-11-29T13:17:11.177Z INFO webdriver: DATA {
+[1-0]   script: 'isElementDisplayed(...) [8489 bytes]',
+[1-0]   args: [
+[1-0]     {
+[1-0]       'element-6066-11e4-a52e-4f735466cecf': 'd8e768c6-560e-439c-bd7a-f1222ac10826',
+[1-0]       ELEMENT: 'd8e768c6-560e-439c-bd7a-f1222ac10826'
+[1-0]     }
+[1-0]   ]
+[1-0] }
+[1-0] 2026-11-29T13:17:11.195Z INFO webdriver: RESULT true
+[1-0] 2026-11-29T13:17:11.196Z INFO webdriver: COMMAND getElementText("d8e768c6-560e-439c-bd7a-f1222ac10826")
+[1-0] 2026-11-29T13:17:11.196Z INFO webdriver: [GET] http://127.0.0.1:55869/session/d6ddeb29-023d-4821-ac64-971dc43e16d0/element/d8e768c6-560e-439c-bd7a-f1222ac10826/text
+[1-0] 2026-11-29T13:17:11.216Z INFO webdriver: RESULT Create
+[1-0] Your Career
+[1-0] 2026-11-29T13:17:11.217Z INFO webdriver: COMMAND navigateTo("https://www.epam.com/careers")
+[1-0] 2026-11-29T13:17:11.218Z INFO webdriver: [POST] http://127.0.0.1:55869/session/d6ddeb29-023d-4821-ac64-971dc43e16d0/url
+[1-0] 2026-11-29T13:17:11.218Z INFO webdriver: DATA { url: 'https://www.epam.com/careers' }
+[1-0] 2026-11-29T13:17:16.573Z INFO webdriver: RESULT null
+[1-0] 2026-11-29T13:17:16.573Z INFO webdriver: COMMAND findElement("css selector", "a.button-body[href*="careers.epam.com/en/jobs"]")
+[1-0] 2026-11-29T13:17:16.573Z INFO webdriver: [POST] http://127.0.0.1:55869/session/d6ddeb29-023d-4821-ac64-971dc43e16d0/element
+[1-0] 2026-11-29T13:17:16.573Z INFO webdriver: DATA {
+[1-0]   using: 'css selector',
+[1-0]   value: 'a.button-body[href*="careers.epam.com/en/jobs"]'
+[1-0] }
+[1-0] 2026-11-29T13:17:16.604Z INFO webdriver: RESULT {
+[1-0]   'element-6066-11e4-a52e-4f735466cecf': 'c197018d-6018-4ab3-b644-80fc5beb3235'
+[1-0] }
+[1-0] 2026-11-29T13:17:16.608Z INFO webdriver: COMMAND elementClick("c197018d-6018-4ab3-b644-80fc5beb3235")
+[1-0] 2026-11-29T13:17:16.608Z INFO webdriver: [POST] http://127.0.0.1:55869/session/d6ddeb29-023d-4821-ac64-971dc43e16d0/element/c197018d-6018-4ab3-b644-80fc5beb3235/click
+[1-0] 2026-11-29T13:17:17.324Z INFO webdriver: RESULT null
+[1-0] 2026-11-29T13:17:17.325Z INFO webdriver: COMMAND getUrl()
+[1-0] 2026-11-29T13:17:17.325Z INFO webdriver: [GET] http://127.0.0.1:55869/session/d6ddeb29-023d-4821-ac64-971dc43e16d0/url
+[1-0] 2026-11-29T13:17:17.329Z INFO webdriver: RESULT https://careers.epam.com/en/jobs?utm_medium=internal&utm_campaign=ta&utm_source=www.epam.com&utm_term=start-your-search-here&utm_content=job-search
+[1-0] 2026-11-29T13:17:17.330Z INFO webdriver: COMMAND getUrl()
+[1-0] 2026-11-29T13:17:17.330Z INFO webdriver: [GET] http://127.0.0.1:55869/session/d6ddeb29-023d-4821-ac64-971dc43e16d0/url
+[1-0] 2026-11-29T13:17:17.334Z INFO webdriver: RESULT https://careers.epam.com/en/jobs?utm_medium=internal&utm_campaign=ta&utm_source=www.epam.com&utm_term=start-your-search-here&utm_content=job-search
+[1-0] 2026-11-29T13:17:17.337Z INFO webdriver: COMMAND navigateTo("https://www.epam.com/")
+[1-0] 2026-11-29T13:17:17.337Z INFO webdriver: [POST] http://127.0.0.1:55869/session/d6ddeb29-023d-4821-ac64-971dc43e16d0/url
+[1-0] 2026-11-29T13:17:17.337Z INFO webdriver: DATA { url: 'https://www.epam.com/' }
+[1-0] 2026-11-29T13:17:17.374Z WARN geckodriver: JavaScript error: https://careers.epam.com/_next/static/chunks/webpack-e441071f41aa0b41.js, line 1: ChunkLoadError: Loading chunk 7587 failed.
+[1-0] 2026-11-29T13:17:17.374Z WARN geckodriver: (error: https://careers.epam.com/_next/static/chunks/7587.b9d4a1bbb09d0e07.js)
+[1-0] 2026-11-29T13:17:17.831Z INFO webdriver: RESULT null
+[1-0] 2026-11-29T13:17:17.831Z INFO webdriver: COMMAND findElement("css selector", "#onetrust-accept-btn-handler")
+[1-0] 2026-11-29T13:17:17.831Z INFO webdriver: COMMAND findElement("css selector", "#onetrust-banner-sdk")
+[1-0] 2026-11-29T13:17:17.832Z INFO webdriver: [POST] http://127.0.0.1:55869/session/d6ddeb29-023d-4821-ac64-971dc43e16d0/element
+[1-0] 2026-11-29T13:17:17.832Z INFO webdriver: DATA { using: 'css selector', value: '#onetrust-accept-btn-handler' }
+[1-0] 2026-11-29T13:17:17.833Z INFO webdriver: [POST] http://127.0.0.1:55869/session/d6ddeb29-023d-4821-ac64-971dc43e16d0/element
+[1-0] 2026-11-29T13:17:17.833Z INFO webdriver: DATA { using: 'css selector', value: '#onetrust-banner-sdk' }
+[1-0] 2026-11-29T13:17:17.850Z INFO geckodriver: 1795958237850	RemoteAgent	WARN	PollPromise timed out after 0 ms
+[1-0] 2026-11-29T13:17:17.853Z INFO webdriver: RESULT {
+[1-0]   error: 'no such element',
+[1-0]   message: 'Unable to locate element: #onetrust-accept-btn-handler',
+[1-0]   stacktrace: 'RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:14:8\n' +
+[1-0]     'WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:169:5\n' +
+[1-0]     'NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:538:5\n' +
+[1-0]     'findElement@chrome://remote/content/marionette/driver.sys.mjs:1109:13\n'
+[1-0] }
+[1-0] 2026-11-29T13:17:17.861Z INFO geckodriver: 1795958237861	RemoteAgent	WARN	PollPromise timed out after 0 ms
+[1-0] 2026-11-29T13:17:17.863Z INFO webdriver: RESULT {
+[1-0]   error: 'no such element',
+[1-0]   message: 'Unable to locate element: #onetrust-banner-sdk',
+[1-0]   stacktrace: 'RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:14:8\n' +
+[1-0]     'WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:169:5\n' +
+[1-0]     'NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:538:5\n' +
+[1-0]     'findElement@chrome://remote/content/marionette/driver.sys.mjs:1109:13\n'
+[1-0] }
+[1-0] 2026-11-29T13:17:17.865Z INFO webdriver: COMMAND findElement("css selector", "#onetrust-banner-sdk")
+[1-0] 2026-11-29T13:17:17.866Z INFO webdriver: [POST] http://127.0.0.1:55869/session/d6ddeb29-023d-4821-ac64-971dc43e16d0/element
+[1-0] 2026-11-29T13:17:17.866Z INFO webdriver: DATA { using: 'css selector', value: '#onetrust-banner-sdk' }
+[1-0] 2026-11-29T13:17:17.868Z INFO geckodriver: 1795958237867	RemoteAgent	WARN	PollPromise timed out after 0 ms
+[1-0] 2026-11-29T13:17:17.870Z INFO webdriver: RESULT {
+[1-0]   error: 'no such element',
+[1-0]   message: 'Unable to locate element: #onetrust-banner-sdk',
+[1-0]   stacktrace: 'RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:14:8\n' +
+[1-0]     'WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:169:5\n' +
+[1-0]     'NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:538:5\n' +
+[1-0]     'findElement@chrome://remote/content/marionette/driver.sys.mjs:1109:13\n'
+[1-0] }
+[1-0] 2026-11-29T13:17:18.377Z INFO webdriver: COMMAND findElement("css selector", "#onetrust-banner-sdk")
+[1-0] 2026-11-29T13:17:18.377Z INFO webdriver: [POST] http://127.0.0.1:55869/session/d6ddeb29-023d-4821-ac64-971dc43e16d0/element
+[1-0] 2026-11-29T13:17:18.377Z INFO webdriver: DATA { using: 'css selector', value: '#onetrust-banner-sdk' }
+[1-0] 2026-11-29T13:17:18.381Z INFO webdriver: RESULT {
+[1-0]   'element-6066-11e4-a52e-4f735466cecf': 'c4ebabd0-800a-40f6-9f25-b4c49bc65165'
+[1-0] }
+[1-0] 2026-11-29T13:17:18.383Z INFO webdriver: COMMAND executeScript(<fn>, <object>)
+[1-0] 2026-11-29T13:17:18.383Z INFO webdriver: [POST] http://127.0.0.1:55869/session/d6ddeb29-023d-4821-ac64-971dc43e16d0/execute/sync
+[1-0] 2026-11-29T13:17:18.383Z INFO webdriver: DATA {
+[1-0]   script: 'isElementDisplayed(...) [8489 bytes]',
+[1-0]   args: [
+[1-0]     {
+[1-0]       'element-6066-11e4-a52e-4f735466cecf': 'c4ebabd0-800a-40f6-9f25-b4c49bc65165',
+[1-0]       ELEMENT: 'c4ebabd0-800a-40f6-9f25-b4c49bc65165'
+[1-0]     }
+[1-0]   ]
+[1-0] }
+[1-0] 2026-11-29T13:17:18.389Z INFO webdriver: RESULT true
+[1-0] 2026-11-29T13:17:18.389Z INFO webdriver: COMMAND findElement("css selector", "#onetrust-accept-btn-handler")
+[1-0] 2026-11-29T13:17:18.389Z INFO webdriver: [POST] http://127.0.0.1:55869/session/d6ddeb29-023d-4821-ac64-971dc43e16d0/element
+[1-0] 2026-11-29T13:17:18.389Z INFO webdriver: DATA { using: 'css selector', value: '#onetrust-accept-btn-handler' }
+[1-0] 2026-11-29T13:17:18.393Z INFO webdriver: RESULT {
+[1-0]   'element-6066-11e4-a52e-4f735466cecf': 'c0a981c3-d3ec-4cbc-abba-4525f7c3b5a2'
+[1-0] }
+[1-0] 2026-11-29T13:17:18.395Z INFO webdriver: COMMAND executeScript(<fn>, <object>)
+[1-0] 2026-11-29T13:17:18.395Z INFO webdriver: [POST] http://127.0.0.1:55869/session/d6ddeb29-023d-4821-ac64-971dc43e16d0/execute/sync
+[1-0] 2026-11-29T13:17:18.395Z INFO webdriver: DATA {
+[1-0]   script: 'isElementDisplayed(...) [8489 bytes]',
+[1-0]   args: [
+[1-0]     {
+[1-0]       'element-6066-11e4-a52e-4f735466cecf': 'c0a981c3-d3ec-4cbc-abba-4525f7c3b5a2',
+[1-0]       ELEMENT: 'c0a981c3-d3ec-4cbc-abba-4525f7c3b5a2'
+[1-0]     }
+[1-0]   ]
+[1-0] }
+[1-0] 2026-11-29T13:17:18.400Z INFO webdriver: RESULT true
+[1-0] 2026-11-29T13:17:18.401Z INFO webdriver: COMMAND executeScript(<fn>, <object>)
+[1-0] 2026-11-29T13:17:18.401Z INFO webdriver: [POST] http://127.0.0.1:55869/session/d6ddeb29-023d-4821-ac64-971dc43e16d0/execute/sync
+[1-0] 2026-11-29T13:17:18.401Z INFO webdriver: DATA {
+[1-0]   script: 'isElementDisplayed(...) [8489 bytes]',
+[1-0]   args: [
+[1-0]     {
+[1-0]       'element-6066-11e4-a52e-4f735466cecf': 'c0a981c3-d3ec-4cbc-abba-4525f7c3b5a2',
+[1-0]       ELEMENT: 'c0a981c3-d3ec-4cbc-abba-4525f7c3b5a2'
+[1-0]     }
+[1-0]   ]
+[1-0] }
+[1-0] 2026-11-29T13:17:18.406Z INFO webdriver: RESULT true
+[1-0] 2026-11-29T13:17:18.407Z INFO webdriver: COMMAND executeScript(<fn>, <object>)
+[1-0] 2026-11-29T13:17:18.407Z INFO webdriver: [POST] http://127.0.0.1:55869/session/d6ddeb29-023d-4821-ac64-971dc43e16d0/execute/sync
+[1-0] 2026-11-29T13:17:18.407Z INFO webdriver: DATA {
+[1-0]   script: 'isElementClickable(...) [5982 bytes]',
+[1-0]   args: [
+[1-0]     {
+[1-0]       'element-6066-11e4-a52e-4f735466cecf': 'c0a981c3-d3ec-4cbc-abba-4525f7c3b5a2',
+[1-0]       ELEMENT: 'c0a981c3-d3ec-4cbc-abba-4525f7c3b5a2'
+[1-0]     }
+[1-0]   ]
+[1-0] }
+[1-0] 2026-11-29T13:17:18.411Z INFO webdriver: RESULT true
+[1-0] 2026-11-29T13:17:18.412Z INFO webdriver: COMMAND elementClick("c0a981c3-d3ec-4cbc-abba-4525f7c3b5a2")
+[1-0] 2026-11-29T13:17:18.412Z INFO webdriver: [POST] http://127.0.0.1:55869/session/d6ddeb29-023d-4821-ac64-971dc43e16d0/element/c0a981c3-d3ec-4cbc-abba-4525f7c3b5a2/click
+[1-0] 2026-11-29T13:17:18.516Z INFO webdriver: RESULT null
+[1-0] 2026-11-29T13:17:18.517Z INFO webdriver: COMMAND executeScript(<fn>, <object>)
+[1-0] 2026-11-29T13:17:18.517Z INFO webdriver: [POST] http://127.0.0.1:55869/session/d6ddeb29-023d-4821-ac64-971dc43e16d0/execute/sync
+[1-0] 2026-11-29T13:17:18.517Z INFO webdriver: DATA {
+[1-0]   script: 'isElementDisplayed(...) [8489 bytes]',
+[1-0]   args: [
+[1-0]     {
+[1-0]       'element-6066-11e4-a52e-4f735466cecf': 'c4ebabd0-800a-40f6-9f25-b4c49bc65165',
+[1-0]       ELEMENT: 'c4ebabd0-800a-40f6-9f25-b4c49bc65165'
+[1-0]     }
+[1-0]   ]
+[1-0] }
+[1-0] 2026-11-29T13:17:18.522Z INFO webdriver: RESULT true
+[1-0] 2026-11-29T13:17:19.023Z INFO webdriver: COMMAND executeScript(<fn>, <object>)
+[1-0] 2026-11-29T13:17:19.023Z INFO webdriver: [POST] http://127.0.0.1:55869/session/d6ddeb29-023d-4821-ac64-971dc43e16d0/execute/sync
+[1-0] 2026-11-29T13:17:19.023Z INFO webdriver: DATA {
+[1-0]   script: 'isElementDisplayed(...) [8489 bytes]',
+[1-0]   args: [
+[1-0]     {
+[1-0]       'element-6066-11e4-a52e-4f735466cecf': 'c4ebabd0-800a-40f6-9f25-b4c49bc65165',
+[1-0]       ELEMENT: 'c4ebabd0-800a-40f6-9f25-b4c49bc65165'
+[1-0]     }
+[1-0]   ]
+[1-0] }
+[1-0] 2026-11-29T13:17:19.028Z INFO webdriver: RESULT true
+[1-0] 2026-11-29T13:17:19.529Z INFO webdriver: COMMAND executeScript(<fn>, <object>)
+[1-0] 2026-11-29T13:17:19.529Z INFO webdriver: [POST] http://127.0.0.1:55869/session/d6ddeb29-023d-4821-ac64-971dc43e16d0/execute/sync
+[1-0] 2026-11-29T13:17:19.529Z INFO webdriver: DATA {
+[1-0]   script: 'isElementDisplayed(...) [8489 bytes]',
+[1-0]   args: [
+[1-0]     {
+[1-0]       'element-6066-11e4-a52e-4f735466cecf': 'c4ebabd0-800a-40f6-9f25-b4c49bc65165',
+[1-0]       ELEMENT: 'c4ebabd0-800a-40f6-9f25-b4c49bc65165'
+[1-0]     }
+[1-0]   ]
+[1-0] }
+[1-0] 2026-11-29T13:17:19.533Z INFO webdriver: RESULT false
+[1-0] 2026-11-29T13:17:19.535Z INFO webdriver: COMMAND deleteSession()
+[1-0] 2026-11-29T13:17:19.536Z INFO webdriver: [DELETE] http://127.0.0.1:55869/session/d6ddeb29-023d-4821-ac64-971dc43e16d0
+[1-0] 2026-11-29T13:17:19.537Z INFO geckodriver: 1795958239537	Marionette	INFO	Stopped listening on port 55885
+[1-0] 2026-11-29T13:17:19.810Z WARN geckodriver: JavaScript error: https://www.epam.com/etc.clientlibs/epam-core/clientlibs/epam-core-elastic-apm.lc-2195b0adc1519de2ff342e4a6d01464e-lc.min.js, line 167: TypeError: NetworkError when attempting to fetch resource.
+[1-0] 2026-11-29T13:17:20.752Z INFO webdriver: RESULT null
+[1-0] 2026-11-29T13:17:20.752Z INFO webdriver: Kill driver process with PID 11344
+[1-0] PASSED in firefox - file:///test/specs/epam.e2e.js
+2026-11-29T13:17:20.874Z INFO @wdio/cli:launcher: Run onWorkerEnd hook
+2026-11-29T13:17:20.874Z INFO @wdio/cli:launcher: Run onComplete hook
+
+ "spec" Reporter:
+------------------------------------------------------------------
+[chrome 128.0.6613.138 mac #0-0] Running: chrome (v128.0.6613.138) on mac
+[chrome 128.0.6613.138 mac #0-0] Session ID: 4b9d1ac72819273dc995c8a9f178e083
+[chrome 128.0.6613.138 mac #0-0]
+[chrome 128.0.6613.138 mac #0-0] » /test/specs/epam.e2e.js
+[chrome 128.0.6613.138 mac #0-0] EPAM website tests
+[chrome 128.0.6613.138 mac #0-0]    ✓ should successfully load the EPAM homepage
+[chrome 128.0.6613.138 mac #0-0]    ✓ should navigate to the Careers page from the homepage
+[chrome 128.0.6613.138 mac #0-0]    ✓ should display the main heading on the Careers page
+[chrome 128.0.6613.138 mac #0-0]    ✓ should navigate to the job search page after clicking the button
+[chrome 128.0.6613.138 mac #0-0]    ✓ should display the cookie banner and accept all cookies
+[chrome 128.0.6613.138 mac #0-0]
+[chrome 128.0.6613.138 mac #0-0] 5 passing (12.2s)
+------------------------------------------------------------------
+[firefox 161.0 mac #1-0] Running: firefox (v161.0) on mac
+[firefox 161.0 mac #1-0] Session ID: d6ddeb29-023d-4821-ac64-971dc43e16d0
+[firefox 161.0 mac #1-0]
+[firefox 161.0 mac #1-0] » /test/specs/epam.e2e.js
+[firefox 161.0 mac #1-0] EPAM website tests
+[firefox 161.0 mac #1-0]    ✓ should successfully load the EPAM homepage
+[firefox 161.0 mac #1-0]    ✓ should navigate to the Careers page from the homepage
+[firefox 161.0 mac #1-0]    ✓ should display the main heading on the Careers page
+[firefox 161.0 mac #1-0]    ✓ should navigate to the job search page after clicking the button
+[firefox 161.0 mac #1-0]    ✓ should display the cookie banner and accept all cookies
+[firefox 161.0 mac #1-0]
+[firefox 161.0 mac #1-0] 5 passing (25.8s)
+
+
+Spec Files:	 2 passed, 2 total (100% completed) in 00:00:32  
+
+2026-11-29T13:17:20.876Z INFO @wdio/local-runner: Shutting down spawned worker
+2026-11-29T13:17:21.128Z INFO @wdio/local-runner: Waiting for 0 to shut down gracefully
+2026-11-29T13:17:21.128Z INFO @wdio/local-runner: shutting down

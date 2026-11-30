@@ -1,29 +1,30 @@
-
-const { expect } = require('@wdio/globals')
-
 describe('EPAM website tests', () => {
 
     // Test 1: Homepage loading
     it('should successfully load the EPAM homepage', async () => {
     await browser.url('/')
 
-    const logo = $('img.header__logo:nth-child(3)')
+    const logo = $('img.header__logo-light')
+    const hero = $('.slider.section')
 
     await expect(browser).toHaveUrl('https://www.epam.com/')
     await expect(logo).toBeDisplayed()
+    await expect(hero).toBeDisplayed()
     })
 
     // Test 2: Navigate from Homepage to Careers
     it('should navigate to the Careers page from the homepage', async () => {
     await browser.url('/')
 
-    const careersLink = $('li.top-navigation__item:nth-child(5) a')
+    const navigation = $('nav.top-navigation-ui-23')
+    const careersLink = $('nav.top-navigation-ui-23 a.top-navigation__item-link[href="/careers"]')
 
+    await expect(navigation).toBeDisplayed()
     await expect(careersLink).toBeDisplayed()
     await expect(careersLink).toBeClickable()
     await careersLink.click()
 
-    await expect(browser).toHaveUrlContaining('/careers')
+    await expect(browser).toHaveUrl(expect.stringContaining('/careers'))
     })
 
     // Test 3: Careers page content
@@ -41,6 +42,10 @@ describe('EPAM website tests', () => {
     await browser.url('/careers')
 
     const searchButton = $('a.button-body[href*="careers.epam.com/en/jobs"]')
+    
+    await expect(searchButton).toBeDisplayed()
+    await expect(searchButton).toBeClickable()
+
     await searchButton.click()
 
     await browser.waitUntil(
@@ -51,7 +56,7 @@ describe('EPAM website tests', () => {
         }
     )
 
-    await expect(browser).toHaveUrlContaining('careers.epam.com/en/jobs')
+    await expect(browser).toHaveUrl(expect.stringContaining('careers.epam.com/en/jobs'))
     })
 
    // Test 5: Cookie consent
@@ -61,17 +66,14 @@ describe('EPAM website tests', () => {
     const cookieBanner = $('#onetrust-banner-sdk')
     const acceptButton = $('#onetrust-accept-btn-handler')
 
-    // Verify that the cookie banner is displayed
     await expect(cookieBanner).toBeDisplayed()
 
-    // Verify that the Accept All button is displayed
     await expect(acceptButton).toBeDisplayed()
     await expect(acceptButton).toBeClickable()
 
-    // Accept all cookies
     await acceptButton.click()
 
-    // Verify that the cookie banner disappears
+    // verify that the cookie banner disappears
     await expect(cookieBanner).not.toBeDisplayed()
     })
 

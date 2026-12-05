@@ -1,0 +1,5 @@
+{
+  "error": "no such element",
+  "message": "Unable to locate element: #onetrust-banner-sdk",
+  "stacktrace": "RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:14:8\nWebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:169:5\nNoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:538:5\nfindElement@chrome://remote/content/marionette/driver.sys.mjs:1109:13\n"
+}

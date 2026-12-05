@@ -1,0 +1,4 @@
+{
+  "using": "css selector",
+  "value": "nav.top-navigation-ui-23 a.top-navigation__item-link[href=\"/careers\"]"
+}

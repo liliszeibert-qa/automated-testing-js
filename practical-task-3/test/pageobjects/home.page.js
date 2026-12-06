@@ -12,7 +12,13 @@ class HomePage extends BasePage {
     get careersLink() {
         return $('nav.top-navigation-ui-23 a.top-navigation__item-link[href="/careers"]')
     }
-
+    
+    getNavigationLink(page) {
+        return $(
+            `nav.top-navigation-ui-23 a.top-navigation__item-link[href="/${page.toLowerCase()}"]`
+        )
+    }
+    
     get cookieBanner() {
         return $('#onetrust-banner-sdk')
     }

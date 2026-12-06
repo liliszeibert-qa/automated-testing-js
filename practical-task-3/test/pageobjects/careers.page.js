@@ -2,7 +2,7 @@ const BasePage = require('./base.page')
 
 class CareersPage extends BasePage {
     get heading() {
-        return $('//span[contains(normalize-space(), "Create Your Career")]')
+        return $('//span[contains(normalize-space(), "Create")]')
     }
 
     get searchButton() {

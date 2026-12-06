@@ -21,8 +21,14 @@ exports.config = {
     // of the config file unless it's absolute.
     //
     specs: [
-        './test/specs/**/*.js'
+        [
+            './test/features/homepage.feature',
+            './test/features/navigation.feature',
+            './test/features/careers.feature',
+            './test/features/cookies.feature'
+        ]
     ],
+    
     // Patterns to exclude.
     exclude: [
         // 'path/to/excluded/files'
@@ -113,7 +119,7 @@ exports.config = {
     //
     // Make sure you have the wdio adapter package for the specific framework installed
     // before running any tests.
-    framework: 'mocha',
+    framework: 'cucumber',
     
     //
     // The number of times to retry the entire specfile when it fails as a whole
@@ -133,10 +139,12 @@ exports.config = {
         'allure'
     ],
 
-    // Options to be passed to Mocha.
-    // See the full list at http://mochajs.org/
-    mochaOpts: {
-        ui: 'bdd',
+    // Options to be passed to Cucumber.
+    cucumberOpts: {
+        require: [
+            './test/step-definitions/**/*.js',
+            './test/support/**/*.js'
+        ],
         timeout: 60000
     },
 
@@ -236,23 +244,7 @@ exports.config = {
      */
     // afterTest: function(test, context, { error, result, duration, passed, retries }) {
     // },
-    afterTest: async function(test, context, { passed }) {
-        if (!passed) {
-            const fs = require('fs')
-            const path = require('path')
-    
-            const screenshotDir = path.join(__dirname, 'screenshots')
-    
-            if (!fs.existsSync(screenshotDir)) {
-                fs.mkdirSync(screenshotDir, { recursive: true })
-            }
-            const browserName = browser.capabilities.browserName;
-            const filename = `${Date.now()}-${browserName}-${test.title.replace(/[^a-z0-9]/gi, '_')}.png`
-            const screenshotPath = path.join(screenshotDir, filename)
-    
-            await browser.saveScreenshot(screenshotPath)
-        }
-    },
+   
 
     /**
      * Hook that gets executed after the suite has ended

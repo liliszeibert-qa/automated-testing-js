@@ -1,1 +1,0 @@
-{"total":2,"items":[{"uid":"17b593f73954c51013855c4118da59e8","name":"EPAM website tests","statistic":{"failed":0,"broken":0,"skipped":5,"passed":10,"unknown":0,"total":15}},{"uid":"abb26bd7c198f7270ec38a4c0832e84f","name":"EPAM Job Search page smoke test","statistic":{"failed":0,"broken":0,"skipped":0,"passed":2,"unknown":0,"total":2}}]}

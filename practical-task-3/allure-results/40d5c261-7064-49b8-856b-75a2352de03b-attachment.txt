@@ -1,9 +1,0 @@
-{
-  "script": "<script> [5982 bytes]",
-  "args": [
-    {
-      "element-6066-11e4-a52e-4f735466cecf": "cda7b62a-10a7-4af7-830b-51f36bfc1c9b",
-      "ELEMENT": "cda7b62a-10a7-4af7-830b-51f36bfc1c9b"
-    }
-  ]
-}

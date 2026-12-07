@@ -1,4 +1,0 @@
-{
-  "using": "css selector",
-  "value": "a.button-body[href*=\"careers.epam.com/en/jobs\"]"
-}
